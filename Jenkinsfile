@@ -37,7 +37,7 @@ pipeline {
             steps {
                 sh '''
                 docker run -d --name $CONTAINER_NAME \
-                -P 8085:80 \
+                -p 8085:80 \
                 $IMAGE_NAME \
                 '''
             }
