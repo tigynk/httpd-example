@@ -1,7 +1,7 @@
 pipeline {
     agent any
  
-    environment [
+    environment {
         IMAGE_NAME = "httpd-jenkins-demo"
         CONTAINER_NAME = "httpd-demo"
 
@@ -9,7 +9,7 @@ pipeline {
 
     stages {
        
-        stage('Checkout') [
+        stage('Checkout') {
            steps {
                echo 'Code checked from git'
 
